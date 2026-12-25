@@ -1,10 +1,11 @@
 {
   "name": "matlack",
   "displayName": "Matlack",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "Draft proposals, quotes, estimates and statements of work, prepare PDFs such as contracts and NDAs for electronic signature, see who has opened and signed them, and get a link to check and send each one yourself.",
   "author": {
     "name": "KMF Ventures",
+    "email": "support@matlack.io",
     "url": "https://matlack.io"
   },
   "homepage": "https://matlack.io/mcp",
