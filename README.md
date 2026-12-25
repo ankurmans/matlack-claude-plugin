@@ -13,17 +13,17 @@ No tool can send, sign or delete a document.
 
 ## Setup
 
-You need a Matlack account, which you can create at https://matlack.io.
+You need a Matlack account, which you can create on the Matlack website.
 
 1. Add the plugin and connect Matlack when Claude asks. Your browser opens Matlack, where you sign in and choose what Claude may do.
 2. Say "Help me get started with Matlack".
-3. To disconnect it, open Settings in Matlack, then Connected AI apps.
+3. To disconnect it, open Connected AI apps in your Matlack account.
 
 ## What it runs and connects to
 
-The plugin is four instruction files and the address of one remote server, `https://matlack.io/api/mcp`, run by KMF Ventures. It has no hooks and no scripts, and it installs nothing.
+The plugin is four sets of written instructions and a connection to one remote server: Matlack's own, run by KMF Ventures. It runs no code on your computer.
 
-Claude sends that server what a request needs: the text and prices of a proposal, a PDF you choose, and the names and email addresses of the people it is for. The server returns the titles, totals and status of your documents, the names of clients and signers, when they opened or signed, and how they read them. What Matlack keeps, and for how long, is in the [privacy policy](https://matlack.io/privacy).
+Claude sends that server what a request needs: the text and prices of a proposal, a PDF you choose, and the names and email addresses of the people it is for. The server returns the titles, totals and status of your documents, the names of clients and signers, when they opened or signed, and how they read them. What Matlack keeps, and for how long, is in Matlack's privacy policy, which this listing links to.
 
 ## Limits
 
@@ -33,4 +33,4 @@ Claude sends that server what a request needs: the text and prices of a proposal
 
 ## Help
 
-[Tool reference](https://matlack.io/mcp) · [Contact](https://matlack.io/contact) · support@matlack.io
+The tool reference and the contact page are linked from this listing and from the Matlack website.

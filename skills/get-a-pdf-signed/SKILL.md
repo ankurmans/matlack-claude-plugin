@@ -10,7 +10,7 @@ description: "Get a PDF such as a contract, NDA or agreement signed by electroni
 3. Matlack is for ordinary business agreements. If the document is a will, a court paper, a family law document or a consumer notice with its own legal rules, say that Matlack isn't meant for it and stop.
 4. Look at the file's size. Matlack can't take an attached file from Claude directly, so the whole PDF has to be written out as base64, which only works for a small one.
    - Up to about 20 KB, when you can read the file's bytes with a tool: encode the file with that tool and call `prepare_signature_request` with the result in `pdfBase64` and a new UUID as `requestId`. Use the same one only when retrying the same draft. Leave `pdf` out.
-   - Larger, or when you can't read the bytes: don't try. Ask the user to upload it at https://matlack.io/envelopes/new, and give them the signers' names and addresses to paste in. Never retype or rebuild the PDF from its text.
+   - Larger, or when you can't read the bytes: don't try. Ask the user to sign in to Matlack in their browser, choose New envelope in the menu and upload it there, and give them the signers' names and addresses to paste in. Never retype or rebuild the PDF from its text.
 5. Leave `fields` empty unless the user gives exact positions. Never guess where a signature goes.
 6. When a draft was made, give the user its link and say that they place the signature fields there.
 7. Once the fields are placed and the user wants to send it, find the request with `list_signature_requests` if you don't have its ID, call `request_signature_send` and give them `confirmUrl` to check the signers and send it.

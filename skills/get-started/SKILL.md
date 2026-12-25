@@ -1,6 +1,6 @@
 ---
 name: get-started
-description: "Set up Matlack after installing the plugin: connect the account, see what is already there, and start a first proposal or signature request. Use when the user asks how to get started with Matlack or what it can do."
+description: "Set up Matlack after adding the plugin: connect the account, see what is already there, and start a first proposal or signature request. Use when the user asks how to get started with Matlack or what it can do."
 ---
 
 # Get started with Matlack
