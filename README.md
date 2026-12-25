@@ -1,11 +1,12 @@
 # Matlack for Claude
 
-Matlack is for sending proposals, quotes and agreements and getting them signed. This plugin connects Claude to your Matlack account and adds four skills for using it.
+Matlack is for sending proposals, quotes and agreements and getting them signed. This plugin connects Claude to your Matlack account and adds nine skills for using it.
 
 ## What it does
 
-- Drafts a proposal or quote from your notes, with a pricing table, terms and a signature block.
-- Tells you who has opened and signed a document, and what they spent time on.
+- Drafts a proposal, quote or statement of work from your notes or a call transcript, with a pricing table, terms and a signature block.
+- Tells you who has opened and signed a document, what they spent time on, and what is waiting on whom across your recent documents.
+- Writes a message to a client who has gone quiet, for you to send yourself.
 - Prepares a small PDF for signature, or points you to the upload page for a larger one.
 - Gives you a link to check a draft and send it yourself.
 
@@ -21,7 +22,7 @@ You need a Matlack account, which you can create on the Matlack website.
 
 ## What it runs and connects to
 
-The plugin is four sets of written instructions and a connection to one remote server: Matlack's own, run by KMF Ventures. It runs no code on your computer.
+The plugin is nine sets of written instructions and a connection to one remote server: Matlack's own, run by KMF Ventures. It runs no code on your computer.
 
 Claude sends that server what a request needs: the text and prices of a proposal, a PDF you choose, and the names and email addresses of the people it is for. The server returns the titles, totals and status of your documents, the names of clients and signers, when they opened or signed, and how they read them. What Matlack keeps, and for how long, is in Matlack's privacy policy, which this listing links to.
 

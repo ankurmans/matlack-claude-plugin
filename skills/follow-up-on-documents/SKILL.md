@@ -1,6 +1,6 @@
 ---
 name: follow-up-on-documents
-description: "See what happened to proposals, quotes and signature requests sent from Matlack: who opened them, what they read, who signed and who hasn't. Use when the user asks about the status of a document or wants to know which clients to chase."
+description: "Check what happened to a proposal, quote or signature request sent from Matlack: who opened it, how they read it, who signed and who hasn't. Use when the user asks about one document or one client, such as whether they have opened or signed it."
 ---
 
 # Follow up on documents
