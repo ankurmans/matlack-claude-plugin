@@ -1,6 +1,6 @@
 ---
 name: get-a-pdf-signed
-description: "Get a PDF such as a contract, NDA or agreement signed with Matlack: prepare a small file here, or point the user to the upload page for a larger one, then get the link to check and send it. Use when the user has a PDF and wants one or more people to sign it."
+description: "Get a PDF such as a contract, NDA or agreement signed by electronic signature (e-signature) with Matlack: prepare a small file here, or point the user to the upload page for a larger one, then get the link to check and send it. Use when the user has a PDF and wants one or more people to sign or e-sign it, or wants to collect signatures online."
 ---
 
 # Get a PDF signed

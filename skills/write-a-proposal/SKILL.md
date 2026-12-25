@@ -1,6 +1,6 @@
 ---
 name: write-a-proposal
-description: "Turn notes, an email or a call summary into a proposal or quote in Matlack with a pricing table, terms and a signature block, then get the link to check and send it. Use when the user wants to write, price or send a proposal, quote, estimate or statement of work."
+description: "Turn notes, an email or a call summary into a proposal or quote in Matlack with a pricing table, terms and a signature block, then get the link to check and send it. Use when the user wants to write, price or send a proposal, quote, estimate, statement of work (SOW) or a bid for a job."
 ---
 
 # Write a proposal or quote
