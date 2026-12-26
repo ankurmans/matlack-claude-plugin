@@ -1,5 +1,7 @@
 # Matlack for Claude
 
+[Español](README.es.md)
+
 Matlack is for sending proposals, quotes and agreements and getting them signed. This plugin connects Claude to your Matlack account and adds nine skills for using it.
 
 ## What it does
@@ -21,6 +23,8 @@ You need a Matlack account, which you can create on the Matlack website.
 3. To disconnect it, open Connected AI apps in your Matlack account.
 
 ## What it runs and connects to
+
+The hosted MCP endpoint is `https://matlack.io/api/mcp`. Connect it using the authorization flow described in the [MCP guide](https://matlack.io/mcp).
 
 The plugin is nine sets of written instructions and a connection to one remote server: Matlack's own, run by KMF Ventures. It runs no code on your computer.
 
